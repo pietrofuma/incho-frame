@@ -1,6 +1,6 @@
 const scope=self.registration.scope;
 const prefix='incho-'+scope+'-';
-const cacheName=prefix+'80904eb5bd86cadd';
+const cacheName=prefix+'66e979f6adfbc677';
 const assets=["index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 const urls=assets.map(path=>new URL(path,scope).href);
 const home=new URL('index.html',scope).href;
